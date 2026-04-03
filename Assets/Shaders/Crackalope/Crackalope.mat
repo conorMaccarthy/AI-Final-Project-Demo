@@ -1,0 +1,89 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &-3468353189812209123
+MonoBehaviour:
+  m_ObjectHideFlags: 11
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d0353a89b1f911e48b9e16bdc9f2e058, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Editor::UnityEditor.Rendering.Universal.AssetVersion
+  version: 10
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Crackalope
+  m_Shader: {fileID: -6465566751694194690, guid: 5390e9d6d37608145b217a37234b83e6, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses:
+  - MOTIONVECTORS
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _Texture_Alterables:
+        m_Texture: {fileID: 2800000, guid: a8eb5cfeb172c8f489ccdb1d7206a831, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Texture_Static:
+        m_Texture: {fileID: 2800000, guid: 13071f48d94e0a045a211fa10ea07b85, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_Lightmaps:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_LightmapsInd:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_ShadowMasks:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _AmbianceColor: 0
+    - _AmbianceColorStrength: 0
+    - _AmbiantLight: 0.498
+    - _AmbiantLightStrength: 0.695
+    - _Enable_RimLight: 0
+    - _LightFalloff: 0.103
+    - _LightSize: 0.324
+    - _QueueControl: 0
+    - _QueueOffset: 0
+    - _SpecularitySize: 0.549
+    - _SpecularityStrength: 0.81
+    - _StaticOnTop: 1
+    - _WorldAmbiantWeight: 0
+    m_Colors:
+    - _AdditionalLightClamping: {r: 0.48, g: 0.23, b: 0, a: 0.001}
+    - _Ambiance: {r: 0.4426576, g: 0.13883945, b: 0.4528302, a: 1}
+    - _BandSize1: {r: 0.53, g: 0.01, b: 0, a: 0}
+    - _BandSize2: {r: -0.23, g: 0.02, b: 0, a: 0}
+    - _BaseColor: {r: 0.6132076, g: 0.47178036, b: 0.19379666, a: 1}
+    - _HSV1: {r: 39, g: 0.66, b: 0.7, a: 0}
+    - _HSV2: {r: 70, g: 0.69, b: 0.39, a: 0}
+    - _HSV3: {r: 1.02, g: 0, b: 0, a: 0}
+    - _LightSize_1: {r: 0.59, g: 0.01, b: 0, a: 0}
+    - _Secondary_Color: {r: 0.51886785, g: 0.32102597, b: 0.14929685, a: 1}
+    - _SpecularityColor: {r: 0.60784316, g: 0.47058824, b: 0.20784314, a: 1}
+    - _Tertiary_color: {r: 0.6132076, g: 0.47178036, b: 0.19379666, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
